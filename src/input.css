@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-dark-blue-500: #485769;
+  --color-dark-blue-600: #37475a;
+  --color-dark-blue-700: #232f3e;
+  --color-dark-blue-900: #191e26;
+  --color-dark-blue-950: #131a22;
+  --color-gold-100: #febd69;
+  --color-gold-200: #faa63a;
+  --color-orange-650: #e47911;
+  --color-yellow-350: #f0c14b;
+
+  --font-arial: "Arial", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+
+  --spacing-7: 1.75rem;
+  --spacing-75px: 75px;
+  --spacing-210px: 210px;
+}
+
+@layer components {
+  .teste {
+    @apply p-4 text-dark-blue-500 bg-dark-blue-950 text-2xl font-roboto;
+  }
+
+  .address-container {
+    @apply flex items-center border border-transparent rounded-sm px-2 py-2 md:py-0;
+  }
+
+  .address-container:hover {
+    @apply border border-white;
+  }
+
+  .item-nav-mid {
+    @apply ml-4 border border-transparent rounded-sm px-2 py-1;
+  }
+
+  .item-nav-mid:hover {
+    @apply border border-white;
+  }
+
+  .item-nav-inf {
+    @apply border-b-2 border-transparent py-1 px-3;
+  }
+
+  .item-nav-inf:hover {
+    @apply border-orange-650  text-orange-650;
+  }
+
+  .btn-amazon-prime {
+    @apply font-semibold text-sm md:text-xs bg-yellow-350 border border-yellow-700 rounded px-3 py-3 md:py-0 md:ml-10 h-12 md:h-8 block md:flex items-center text-center w-full md:w-auto;
+  }
+}
